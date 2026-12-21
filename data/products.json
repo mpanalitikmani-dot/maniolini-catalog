@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:06:11+00:00",
+ "updated": "2026-12-21T10:13:30+00:00",
  "source": "https://maniolini.ru",
  "categories": [
   {
@@ -401,31 +401,6 @@
    ],
    "colors": [
     {
-     "oid": 37774,
-     "title": "Красный",
-     "swatch": "https://maniolini.ru/upload/uf/2a6/sa9lvq3afjoaddy326eujlaf4kmqf13z.png",
-     "url": "https://maniolini.ru/catalog/odezhda/svitery/sviter_osv01/?oid=37774",
-     "price": 1900,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/bc6/6jqxy5gp4q3kqq6vxf4a7o0l22h2da4e.jpg",
-      "https://maniolini.ru/upload/iblock/765/3825c2af8de2xjib0hqwmbs4dkway4w7.jpg",
-      "https://maniolini.ru/upload/iblock/c92/p4uw71du3vgm0vaj5k729cqcsl3jxgd3.jpg",
-      "https://maniolini.ru/upload/iblock/42e/mr5h1gyndv4yvo2lf2l2vuoxryqqaa5i.jpg",
-      "https://maniolini.ru/upload/iblock/47a/j6zff9aogo8l2dme0u9ed3dwtsz828fw.jpg",
-      "https://maniolini.ru/upload/iblock/737/qkl5ds1q55wp2754pjxoczb5j2kivj9u.jpg",
-      "https://maniolini.ru/upload/iblock/662/cc8fux3ij5lt439ekc892yygifetx34n.jpg",
-      "https://maniolini.ru/upload/iblock/70c/qq4d6n9cc52f1bxiokl0mpwygy37t8i9.jpg",
-      "https://maniolini.ru/upload/iblock/c13/0xtlr0usxtjzjdsdfxf5eto1pp3pcdx5.jpg"
-     ],
-     "sizes": [
-      "S",
-      "M",
-      "L",
-      "XL"
-     ]
-    },
-    {
      "oid": 37771,
      "title": "Синий",
      "swatch": "https://maniolini.ru/upload/uf/df8/er652dk5em326ohh420a4zmfxszuccfi.png",
@@ -441,6 +416,31 @@
       "https://maniolini.ru/upload/iblock/1e1/m5xad9n0ddtnti555x4hwwf5y3wvvwws.jpg",
       "https://maniolini.ru/upload/iblock/0d1/yk7e8tzi7fmvvv04xzyyy2c424i8ds40.jpg",
       "https://maniolini.ru/upload/iblock/aa2/9w54r31knxd0t97b3adqzw0x63pcph61.jpg",
+      "https://maniolini.ru/upload/iblock/c13/0xtlr0usxtjzjdsdfxf5eto1pp3pcdx5.jpg"
+     ],
+     "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+     ]
+    },
+    {
+     "oid": 37769,
+     "title": "Красный",
+     "swatch": "https://maniolini.ru/upload/uf/2a6/sa9lvq3afjoaddy326eujlaf4kmqf13z.png",
+     "url": "https://maniolini.ru/catalog/odezhda/svitery/sviter_osv01/?oid=37769",
+     "price": 1900,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/bc6/6jqxy5gp4q3kqq6vxf4a7o0l22h2da4e.jpg",
+      "https://maniolini.ru/upload/iblock/765/3825c2af8de2xjib0hqwmbs4dkway4w7.jpg",
+      "https://maniolini.ru/upload/iblock/c92/p4uw71du3vgm0vaj5k729cqcsl3jxgd3.jpg",
+      "https://maniolini.ru/upload/iblock/42e/mr5h1gyndv4yvo2lf2l2vuoxryqqaa5i.jpg",
+      "https://maniolini.ru/upload/iblock/47a/j6zff9aogo8l2dme0u9ed3dwtsz828fw.jpg",
+      "https://maniolini.ru/upload/iblock/737/qkl5ds1q55wp2754pjxoczb5j2kivj9u.jpg",
+      "https://maniolini.ru/upload/iblock/662/cc8fux3ij5lt439ekc892yygifetx34n.jpg",
+      "https://maniolini.ru/upload/iblock/70c/qq4d6n9cc52f1bxiokl0mpwygy37t8i9.jpg",
       "https://maniolini.ru/upload/iblock/c13/0xtlr0usxtjzjdsdfxf5eto1pp3pcdx5.jpg"
      ],
      "sizes": [
@@ -476,10 +476,10 @@
      ]
     },
     {
-     "oid": 35605,
+     "oid": 35608,
      "title": "Голубой",
      "swatch": "https://maniolini.ru/upload/uf/66d/ek2832hdyqhgd8wgrz5e7dct0r5xv1j6.png",
-     "url": "https://maniolini.ru/catalog/odezhda/svitery/sviter_osv01/?oid=35605",
+     "url": "https://maniolini.ru/catalog/odezhda/svitery/sviter_osv01/?oid=35608",
      "price": 1900,
      "oldPrice": null,
      "images": [
@@ -501,10 +501,10 @@
      ]
     },
     {
-     "oid": 35597,
+     "oid": 35600,
      "title": "Бежевый",
      "swatch": "https://maniolini.ru/upload/uf/01f/zfhhby3mpxuie56u8p9eof9050919i47.png",
-     "url": "https://maniolini.ru/catalog/odezhda/svitery/sviter_osv01/?oid=35597",
+     "url": "https://maniolini.ru/catalog/odezhda/svitery/sviter_osv01/?oid=35600",
      "price": 1900,
      "oldPrice": null,
      "images": [
@@ -636,10 +636,10 @@
    ],
    "colors": [
     {
-     "oid": 37161,
+     "oid": 37164,
      "title": "Черный",
      "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/odezhda/bryuki/bryuki_barbi_obt01_26_160_bez_shlyevki/?oid=37161",
+     "url": "https://maniolini.ru/catalog/odezhda/bryuki/bryuki_barbi_obt01_26_160_bez_shlyevki/?oid=37164",
      "price": 1900,
      "oldPrice": null,
      "images": [
@@ -1320,18 +1320,18 @@
    ],
    "colors": [
     {
-     "oid": 25229,
+     "oid": 25255,
      "title": "Черный",
      "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/odezhda/kostyumy/kostyum_odkm19_s_printom_tsepi_/?oid=25229",
+     "url": "https://maniolini.ru/catalog/odezhda/kostyumy/kostyum_odkm19_s_printom_tsepi_/?oid=25255",
      "price": 3100,
      "oldPrice": null,
      "images": [
       "https://maniolini.ru/upload/iblock/91c/gff0av71qdp2qx4b0ba4miadvyhjvkn3.jpg",
       "https://maniolini.ru/upload/iblock/59b/nuwq3qzl4t0ode47c6m6jz1darrubm2s.png",
       "https://maniolini.ru/upload/iblock/21c/dn7juphgycfh6yr144hnb78xot1322zw.jpg",
-      "https://maniolini.ru/upload/iblock/1b9/tfhu7dronpthku0jr3o17vsv599pxole.jpg",
       "https://maniolini.ru/upload/iblock/323/3rwnurvq06c4oyvdv74gx52hh72rbyle.jpg",
+      "https://maniolini.ru/upload/iblock/1b9/tfhu7dronpthku0jr3o17vsv599pxole.jpg",
       "https://maniolini.ru/upload/iblock/1bb/7k1o0rn7v4r3m2sba1hicbv0x7vsanc2.jpg",
       "https://maniolini.ru/upload/iblock/b95/1y2bej4liawyk4m77u6bh7d50n24d17h.jpg"
      ],
@@ -1344,10 +1344,10 @@
      ]
     },
     {
-     "oid": 25205,
+     "oid": 25228,
      "title": "Зеленый",
      "swatch": "https://maniolini.ru/upload/uf/18f/t9ov8b8ypxz2zvyn6ts0fr9hi55ufyp4.png",
-     "url": "https://maniolini.ru/catalog/odezhda/kostyumy/kostyum_odkm19_s_printom_tsepi_/?oid=25205",
+     "url": "https://maniolini.ru/catalog/odezhda/kostyumy/kostyum_odkm19_s_printom_tsepi_/?oid=25228",
      "price": 3100,
      "oldPrice": null,
      "images": [
@@ -1468,15 +1468,14 @@
    "sale": false,
    "allSizes": [
     "L",
-    "XL",
-    "XS"
+    "XL"
    ],
    "colors": [
     {
-     "oid": 32629,
+     "oid": 32621,
      "title": "Черный",
      "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/odezhda/bryuki/bryuki_barbi_obt01_160_bez_shlyevki/?oid=32629",
+     "url": "https://maniolini.ru/catalog/odezhda/bryuki/bryuki_barbi_obt01_160_bez_shlyevki/?oid=32621",
      "price": 1700,
      "oldPrice": null,
      "images": [
@@ -1488,8 +1487,7 @@
      ],
      "sizes": [
       "L",
-      "XL",
-      "XS"
+      "XL"
      ]
     }
    ],
@@ -1604,10 +1602,10 @@
      ]
     },
     {
-     "oid": 20839,
+     "oid": 20841,
      "title": "Черный",
      "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/odezhda/kostyumy/kostyum_odkm18_odnotonnyy/?oid=20839",
+     "url": "https://maniolini.ru/catalog/odezhda/kostyumy/kostyum_odkm18_odnotonnyy/?oid=20841",
      "price": 2900,
      "oldPrice": null,
      "images": [
@@ -2784,44 +2782,6 @@
    "price": 5400
   },
   {
-   "id": 37137,
-   "name": "Ботфорты",
-   "category": "obuv",
-   "subsection": "demisezon",
-   "subsectionTitle": "Демисезон",
-   "hit": true,
-   "new": false,
-   "sale": false,
-   "allSizes": [
-    "40"
-   ],
-   "colors": [
-    {
-     "oid": 37145,
-     "title": "Черный",
-     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/demisezon/botforty/botforty_d63_1_p5/?oid=37145",
-     "price": 5500,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/adf/sx5czsuwsg995a4v7xqv40i1al2o2cur.jpg",
-      "https://maniolini.ru/upload/iblock/de2/rrb64rxqjo0eb8mwl5vkhbjzxal2px9p.jpg",
-      "https://maniolini.ru/upload/iblock/e52/yz6ersyz7ajvaum86vapf0nltthusa2r.jpg",
-      "https://maniolini.ru/upload/iblock/a84/weerjdrvpip2w2zu63h38j5nc3phofds.jpg",
-      "https://maniolini.ru/upload/iblock/7ee/18qntbwme0mz708lpaam0t1y5dkbl9nr.jpg",
-      "https://maniolini.ru/upload/iblock/2db/rcft8jz6wub0bfjs0m34bq9bu1hqlhd6.jpg",
-      "https://maniolini.ru/upload/iblock/dba/8bn30vo7klk4wwysik81jo0dtvw4mfas.jpg",
-      "https://maniolini.ru/upload/iblock/e6a/m5nar2c67dny2u3scjweov8jjz5a1nq1.jpg",
-      "https://maniolini.ru/upload/iblock/1a8/jqpeinjcp6qcitdk5i80hl83rcd5wt9d.jpg"
-     ],
-     "sizes": [
-      "40"
-     ]
-    }
-   ],
-   "price": 5500
-  },
-  {
    "id": 34231,
    "name": "Сапоги",
    "category": "obuv",
@@ -2883,6 +2843,44 @@
     }
    ],
    "price": 5400
+  },
+  {
+   "id": 37137,
+   "name": "Ботфорты",
+   "category": "obuv",
+   "subsection": "demisezon",
+   "subsectionTitle": "Демисезон",
+   "hit": true,
+   "new": false,
+   "sale": false,
+   "allSizes": [
+    "40"
+   ],
+   "colors": [
+    {
+     "oid": 37145,
+     "title": "Черный",
+     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
+     "url": "https://maniolini.ru/catalog/obuv/demisezon/botforty/botforty_d63_1_p5/?oid=37145",
+     "price": 5500,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/adf/sx5czsuwsg995a4v7xqv40i1al2o2cur.jpg",
+      "https://maniolini.ru/upload/iblock/de2/rrb64rxqjo0eb8mwl5vkhbjzxal2px9p.jpg",
+      "https://maniolini.ru/upload/iblock/e52/yz6ersyz7ajvaum86vapf0nltthusa2r.jpg",
+      "https://maniolini.ru/upload/iblock/a84/weerjdrvpip2w2zu63h38j5nc3phofds.jpg",
+      "https://maniolini.ru/upload/iblock/7ee/18qntbwme0mz708lpaam0t1y5dkbl9nr.jpg",
+      "https://maniolini.ru/upload/iblock/2db/rcft8jz6wub0bfjs0m34bq9bu1hqlhd6.jpg",
+      "https://maniolini.ru/upload/iblock/dba/8bn30vo7klk4wwysik81jo0dtvw4mfas.jpg",
+      "https://maniolini.ru/upload/iblock/e6a/m5nar2c67dny2u3scjweov8jjz5a1nq1.jpg",
+      "https://maniolini.ru/upload/iblock/1a8/jqpeinjcp6qcitdk5i80hl83rcd5wt9d.jpg"
+     ],
+     "sizes": [
+      "40"
+     ]
+    }
+   ],
+   "price": 5500
   },
   {
    "id": 34314,
@@ -4703,6 +4701,71 @@
    "price": 2590
   },
   {
+   "id": 34243,
+   "name": "Сапоги",
+   "category": "obuv",
+   "subsection": "demisezon",
+   "subsectionTitle": "Демисезон",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [
+    "37",
+    "39"
+   ],
+   "colors": [
+    {
+     "oid": 34777,
+     "title": "Черный",
+     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
+     "url": "https://maniolini.ru/catalog/obuv/demisezon/sapogi/sapogi_sdn86_2_k3_5/?oid=34777",
+     "price": 8400,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/153/6604rvfsr422xqaytxfs0rqq1yaspx5s.jpg",
+      "https://maniolini.ru/upload/iblock/ae1/g7r55m92dx6tf57nmwbv47nv3tyauboa.jpg",
+      "https://maniolini.ru/upload/iblock/1d8/499lh55td07bzl42kgr0t5z80m0342xu.jpg",
+      "https://maniolini.ru/upload/iblock/d51/7z9310z9i5w1b987yrfz6ng9m9sqo8ev.jpg",
+      "https://maniolini.ru/upload/iblock/531/lp2iyie0s21cpnz0k9417gjqa3d9yg8z.jpg",
+      "https://maniolini.ru/upload/iblock/819/5ye7ftrsboqz2p58j5onqs0nhw0fbwcr.jpg",
+      "https://maniolini.ru/upload/iblock/f09/vxegzu0m3r41k4l9415m0h956s7xxpzp.jpg",
+      "https://maniolini.ru/upload/iblock/fab/kljm8pjkkvuoubnvr1fles3vsiiwthn8.jpg",
+      "https://maniolini.ru/upload/iblock/1e6/pxzv9pjit0cne9dk275nlf3c9eyhlabs.jpg",
+      "https://maniolini.ru/upload/iblock/197/jv5jkctrq2j3w20fdknlalnnmy45sno6.jpg",
+      "https://maniolini.ru/upload/iblock/51e/xye00pwmi34u74v38vb25u8rqo1eajjk.jpg"
+     ],
+     "sizes": [
+      "37"
+     ]
+    },
+    {
+     "oid": 34390,
+     "title": "Коричневый",
+     "swatch": "https://maniolini.ru/upload/uf/cd5/xhlk05k1356ql3sydwtuxy43n0oqwydi.png",
+     "url": "https://maniolini.ru/catalog/obuv/demisezon/sapogi/sapogi_sdn86_2_k3_5/?oid=34390",
+     "price": 8400,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/68c/rmm3guuqaogcnfvn9eadz5te1rkvwukq.jpg",
+      "https://maniolini.ru/upload/iblock/61f/4z59y2kdoh14hvd3oz4w8lgvla1cldpb.jpg",
+      "https://maniolini.ru/upload/iblock/820/voh4n8wbpirutzmodexd90mt0jx3fh9s.jpg",
+      "https://maniolini.ru/upload/iblock/c41/rcpu2ag0g9njpc6jjyfqkc97wpnw6hue.jpg",
+      "https://maniolini.ru/upload/iblock/947/nvajy1647jn0h1c7mxcc24yvcx8j3d4p.jpg",
+      "https://maniolini.ru/upload/iblock/b26/rq6ncpma9i1wyqo8laejvboy6irfwiq5.jpg",
+      "https://maniolini.ru/upload/iblock/cc6/3zi496rzgnx44rpzkvs7420zuq0h66rb.jpg",
+      "https://maniolini.ru/upload/iblock/7cb/hxiick6netn88hp622dwjkbahw86da56.jpg",
+      "https://maniolini.ru/upload/iblock/6c2/roewrrhko38fz7j9fkfewc7uu45wwqqr.jpg",
+      "https://maniolini.ru/upload/iblock/964/qvw3p2grthtw6yc9y4k96y900g5qoqtj.jpg",
+      "https://maniolini.ru/upload/iblock/51e/xye00pwmi34u74v38vb25u8rqo1eajjk.jpg"
+     ],
+     "sizes": [
+      "39"
+     ]
+    }
+   ],
+   "price": 8400
+  },
+  {
    "id": 19171,
    "name": "Босоножки",
    "category": "obuv",
@@ -4807,71 +4870,6 @@
    "price": 2940
   },
   {
-   "id": 34243,
-   "name": "Сапоги",
-   "category": "obuv",
-   "subsection": "demisezon",
-   "subsectionTitle": "Демисезон",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [
-    "37",
-    "39"
-   ],
-   "colors": [
-    {
-     "oid": 34777,
-     "title": "Черный",
-     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/demisezon/sapogi/sapogi_sdn86_2_k3_5/?oid=34777",
-     "price": 8400,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/153/6604rvfsr422xqaytxfs0rqq1yaspx5s.jpg",
-      "https://maniolini.ru/upload/iblock/ae1/g7r55m92dx6tf57nmwbv47nv3tyauboa.jpg",
-      "https://maniolini.ru/upload/iblock/1d8/499lh55td07bzl42kgr0t5z80m0342xu.jpg",
-      "https://maniolini.ru/upload/iblock/d51/7z9310z9i5w1b987yrfz6ng9m9sqo8ev.jpg",
-      "https://maniolini.ru/upload/iblock/531/lp2iyie0s21cpnz0k9417gjqa3d9yg8z.jpg",
-      "https://maniolini.ru/upload/iblock/819/5ye7ftrsboqz2p58j5onqs0nhw0fbwcr.jpg",
-      "https://maniolini.ru/upload/iblock/f09/vxegzu0m3r41k4l9415m0h956s7xxpzp.jpg",
-      "https://maniolini.ru/upload/iblock/fab/kljm8pjkkvuoubnvr1fles3vsiiwthn8.jpg",
-      "https://maniolini.ru/upload/iblock/1e6/pxzv9pjit0cne9dk275nlf3c9eyhlabs.jpg",
-      "https://maniolini.ru/upload/iblock/197/jv5jkctrq2j3w20fdknlalnnmy45sno6.jpg",
-      "https://maniolini.ru/upload/iblock/51e/xye00pwmi34u74v38vb25u8rqo1eajjk.jpg"
-     ],
-     "sizes": [
-      "37"
-     ]
-    },
-    {
-     "oid": 34390,
-     "title": "Коричневый",
-     "swatch": "https://maniolini.ru/upload/uf/cd5/xhlk05k1356ql3sydwtuxy43n0oqwydi.png",
-     "url": "https://maniolini.ru/catalog/obuv/demisezon/sapogi/sapogi_sdn86_2_k3_5/?oid=34390",
-     "price": 8400,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/68c/rmm3guuqaogcnfvn9eadz5te1rkvwukq.jpg",
-      "https://maniolini.ru/upload/iblock/61f/4z59y2kdoh14hvd3oz4w8lgvla1cldpb.jpg",
-      "https://maniolini.ru/upload/iblock/820/voh4n8wbpirutzmodexd90mt0jx3fh9s.jpg",
-      "https://maniolini.ru/upload/iblock/c41/rcpu2ag0g9njpc6jjyfqkc97wpnw6hue.jpg",
-      "https://maniolini.ru/upload/iblock/947/nvajy1647jn0h1c7mxcc24yvcx8j3d4p.jpg",
-      "https://maniolini.ru/upload/iblock/b26/rq6ncpma9i1wyqo8laejvboy6irfwiq5.jpg",
-      "https://maniolini.ru/upload/iblock/cc6/3zi496rzgnx44rpzkvs7420zuq0h66rb.jpg",
-      "https://maniolini.ru/upload/iblock/7cb/hxiick6netn88hp622dwjkbahw86da56.jpg",
-      "https://maniolini.ru/upload/iblock/6c2/roewrrhko38fz7j9fkfewc7uu45wwqqr.jpg",
-      "https://maniolini.ru/upload/iblock/964/qvw3p2grthtw6yc9y4k96y900g5qoqtj.jpg",
-      "https://maniolini.ru/upload/iblock/51e/xye00pwmi34u74v38vb25u8rqo1eajjk.jpg"
-     ],
-     "sizes": [
-      "39"
-     ]
-    }
-   ],
-   "price": 8400
-  },
-  {
    "id": 19506,
    "name": "Босоножки",
    "category": "obuv",
@@ -4938,44 +4936,6 @@
    "price": 2940
   },
   {
-   "id": 19209,
-   "name": "Босоножки",
-   "category": "obuv",
-   "subsection": "leto",
-   "subsectionTitle": "Лето",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [
-    "39"
-   ],
-   "colors": [
-    {
-     "oid": 23408,
-     "title": "Красный",
-     "swatch": "https://maniolini.ru/upload/uf/2a6/sa9lvq3afjoaddy326eujlaf4kmqf13z.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_171t9_1/?oid=23408",
-     "price": 3080,
-     "oldPrice": 4400,
-     "images": [
-      "https://maniolini.ru/upload/iblock/117/qi5ujq33e2sdqv5kd86h8itt0dw6ejtc.jpg",
-      "https://maniolini.ru/upload/iblock/6cd/atxqq69f9s8bzph05x5sx5qu1l8fi3tq.jpg",
-      "https://maniolini.ru/upload/iblock/63c/4wn0mkqh9xyfb3iz6zcaiutek30gv938.jpg",
-      "https://maniolini.ru/upload/iblock/c67/pqm13f6aewhdyhhdd88quir44sjl5335.jpg",
-      "https://maniolini.ru/upload/iblock/c8c/71cllyxjk5ztoca2tg643i1h0mqvl3eu.jpg",
-      "https://maniolini.ru/upload/iblock/0b7/g270qqifx35i3x4iug1ign4ibr4pjpu6.jpg",
-      "https://maniolini.ru/upload/iblock/cc7/n8yas2spmo6lcxrbfhzgcvv24tjzihhg.jpg",
-      "https://maniolini.ru/upload/iblock/05a/0qi9i73l67f90byis5xx5g9e841taa4y.jpg",
-      "https://maniolini.ru/upload/iblock/bb9/3q7pm1y0my8kl859i3cq1j1g519jnv2h.jpg"
-     ],
-     "sizes": [
-      "39"
-     ]
-    }
-   ],
-   "price": 3080
-  },
-  {
    "id": 34291,
    "name": "Сапоги",
    "category": "obuv",
@@ -5013,6 +4973,44 @@
     }
    ],
    "price": 4700
+  },
+  {
+   "id": 19209,
+   "name": "Босоножки",
+   "category": "obuv",
+   "subsection": "leto",
+   "subsectionTitle": "Лето",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [
+    "39"
+   ],
+   "colors": [
+    {
+     "oid": 23408,
+     "title": "Красный",
+     "swatch": "https://maniolini.ru/upload/uf/2a6/sa9lvq3afjoaddy326eujlaf4kmqf13z.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_171t9_1/?oid=23408",
+     "price": 3080,
+     "oldPrice": 4400,
+     "images": [
+      "https://maniolini.ru/upload/iblock/117/qi5ujq33e2sdqv5kd86h8itt0dw6ejtc.jpg",
+      "https://maniolini.ru/upload/iblock/6cd/atxqq69f9s8bzph05x5sx5qu1l8fi3tq.jpg",
+      "https://maniolini.ru/upload/iblock/63c/4wn0mkqh9xyfb3iz6zcaiutek30gv938.jpg",
+      "https://maniolini.ru/upload/iblock/c67/pqm13f6aewhdyhhdd88quir44sjl5335.jpg",
+      "https://maniolini.ru/upload/iblock/c8c/71cllyxjk5ztoca2tg643i1h0mqvl3eu.jpg",
+      "https://maniolini.ru/upload/iblock/0b7/g270qqifx35i3x4iug1ign4ibr4pjpu6.jpg",
+      "https://maniolini.ru/upload/iblock/cc7/n8yas2spmo6lcxrbfhzgcvv24tjzihhg.jpg",
+      "https://maniolini.ru/upload/iblock/05a/0qi9i73l67f90byis5xx5g9e841taa4y.jpg",
+      "https://maniolini.ru/upload/iblock/bb9/3q7pm1y0my8kl859i3cq1j1g519jnv2h.jpg"
+     ],
+     "sizes": [
+      "39"
+     ]
+    }
+   ],
+   "price": 3080
   },
   {
    "id": 18852,
@@ -5054,7 +5052,7 @@
    "price": 5700
   },
   {
-   "id": 34258,
+   "id": 34288,
    "name": "Ботфорты",
    "category": "obuv",
    "subsection": "demisezon",
@@ -5067,29 +5065,30 @@
    ],
    "colors": [
     {
-     "oid": 34694,
+     "oid": 35333,
      "title": "Черный",
      "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/demisezon/botforty/botforty_dn63_1_p5/?oid=34694",
-     "price": 5300,
+     "url": "https://maniolini.ru/catalog/obuv/demisezon/botforty/botforty_d111_2_k10/?oid=35333",
+     "price": 5200,
      "oldPrice": null,
      "images": [
-      "https://maniolini.ru/upload/iblock/c82/2bjf25u6ciobslr9ksrgxiojwjjubfdz.jpg",
-      "https://maniolini.ru/upload/iblock/175/btkv483uyw2azdgufdgygj9tc2d3p0zl.jpg",
-      "https://maniolini.ru/upload/iblock/06d/nv1lpzk2addt0aofkjgd7b509oz3pur7.jpg",
-      "https://maniolini.ru/upload/iblock/77d/701yzo0upwvbka67kfhjkkx1sxfh2hzo.jpg",
-      "https://maniolini.ru/upload/iblock/361/r7qn100c0fd3wjncx0qcqq3v7p7um4du.jpg",
-      "https://maniolini.ru/upload/iblock/ffe/uo8g8vcfrvohbc8u3amlkxi1b3ofr1sg.jpg",
-      "https://maniolini.ru/upload/iblock/f9b/90inronqvo6004n3jws27jfb44ve9kdb.jpg",
-      "https://maniolini.ru/upload/iblock/667/534nv8dik12jfnitlr20vq9cdme5m74w.jpg",
-      "https://maniolini.ru/upload/iblock/cc9/8pvuh6ul3c5haxxaoojpcgo2mcgmaqn1.jpg"
+      "https://maniolini.ru/upload/iblock/ea0/p88l0u155yncw78o34mytp5ormgk2cmg.jpg",
+      "https://maniolini.ru/upload/iblock/319/r3kcx520t2kc67vj4iwedkq9e0fukqjs.jpg",
+      "https://maniolini.ru/upload/iblock/661/4g3frh2xlgcntat4uc3a8pvi1ti6e0j9.jpg",
+      "https://maniolini.ru/upload/iblock/0f4/0bml5jiwpe1cfenirxn2v31sil6n8ski.jpg",
+      "https://maniolini.ru/upload/iblock/86e/7o0gxtdv3138jufqx6tah78vcxcrjw0b.jpg",
+      "https://maniolini.ru/upload/iblock/037/rnf7stf3lu1e73b2b8gb2ngijprvp2wn.jpg",
+      "https://maniolini.ru/upload/iblock/34a/9m2e7zejz3f2kwfrjdtofodhe1eeovxi.jpg",
+      "https://maniolini.ru/upload/iblock/7e8/ex2wvgdpg78lk71w0t6l38y7klgw0xjo.jpg",
+      "https://maniolini.ru/upload/iblock/847/kpbfmotls5hzmxz8ejj5ynp5pzwfqo1y.jpg",
+      "https://maniolini.ru/upload/iblock/5e6/bjjnehghma7n19lkigdmbnu356bwcnfw.jpg"
      ],
      "sizes": [
       "36"
      ]
     }
    ],
-   "price": 5300
+   "price": 5200
   },
   {
    "id": 34290,
@@ -5129,6 +5128,44 @@
     }
    ],
    "price": 5000
+  },
+  {
+   "id": 34258,
+   "name": "Ботфорты",
+   "category": "obuv",
+   "subsection": "demisezon",
+   "subsectionTitle": "Демисезон",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [
+    "36"
+   ],
+   "colors": [
+    {
+     "oid": 34694,
+     "title": "Черный",
+     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
+     "url": "https://maniolini.ru/catalog/obuv/demisezon/botforty/botforty_dn63_1_p5/?oid=34694",
+     "price": 5300,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/c82/2bjf25u6ciobslr9ksrgxiojwjjubfdz.jpg",
+      "https://maniolini.ru/upload/iblock/175/btkv483uyw2azdgufdgygj9tc2d3p0zl.jpg",
+      "https://maniolini.ru/upload/iblock/06d/nv1lpzk2addt0aofkjgd7b509oz3pur7.jpg",
+      "https://maniolini.ru/upload/iblock/77d/701yzo0upwvbka67kfhjkkx1sxfh2hzo.jpg",
+      "https://maniolini.ru/upload/iblock/361/r7qn100c0fd3wjncx0qcqq3v7p7um4du.jpg",
+      "https://maniolini.ru/upload/iblock/ffe/uo8g8vcfrvohbc8u3amlkxi1b3ofr1sg.jpg",
+      "https://maniolini.ru/upload/iblock/f9b/90inronqvo6004n3jws27jfb44ve9kdb.jpg",
+      "https://maniolini.ru/upload/iblock/667/534nv8dik12jfnitlr20vq9cdme5m74w.jpg",
+      "https://maniolini.ru/upload/iblock/cc9/8pvuh6ul3c5haxxaoojpcgo2mcgmaqn1.jpg"
+     ],
+     "sizes": [
+      "36"
+     ]
+    }
+   ],
+   "price": 5300
   },
   {
    "id": 19149,
@@ -5193,45 +5230,6 @@
    "price": 3080
   },
   {
-   "id": 34288,
-   "name": "Ботфорты",
-   "category": "obuv",
-   "subsection": "demisezon",
-   "subsectionTitle": "Демисезон",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [
-    "36"
-   ],
-   "colors": [
-    {
-     "oid": 35333,
-     "title": "Черный",
-     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/demisezon/botforty/botforty_d111_2_k10/?oid=35333",
-     "price": 5200,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/ea0/p88l0u155yncw78o34mytp5ormgk2cmg.jpg",
-      "https://maniolini.ru/upload/iblock/319/r3kcx520t2kc67vj4iwedkq9e0fukqjs.jpg",
-      "https://maniolini.ru/upload/iblock/661/4g3frh2xlgcntat4uc3a8pvi1ti6e0j9.jpg",
-      "https://maniolini.ru/upload/iblock/0f4/0bml5jiwpe1cfenirxn2v31sil6n8ski.jpg",
-      "https://maniolini.ru/upload/iblock/86e/7o0gxtdv3138jufqx6tah78vcxcrjw0b.jpg",
-      "https://maniolini.ru/upload/iblock/037/rnf7stf3lu1e73b2b8gb2ngijprvp2wn.jpg",
-      "https://maniolini.ru/upload/iblock/34a/9m2e7zejz3f2kwfrjdtofodhe1eeovxi.jpg",
-      "https://maniolini.ru/upload/iblock/7e8/ex2wvgdpg78lk71w0t6l38y7klgw0xjo.jpg",
-      "https://maniolini.ru/upload/iblock/847/kpbfmotls5hzmxz8ejj5ynp5pzwfqo1y.jpg",
-      "https://maniolini.ru/upload/iblock/5e6/bjjnehghma7n19lkigdmbnu356bwcnfw.jpg"
-     ],
-     "sizes": [
-      "36"
-     ]
-    }
-   ],
-   "price": 5200
-  },
-  {
    "id": 34321,
    "name": "Ботильоны",
    "category": "obuv",
@@ -5269,62 +5267,6 @@
     }
    ],
    "price": 4900
-  },
-  {
-   "id": 19508,
-   "name": "Босоножки",
-   "category": "obuv",
-   "subsection": "leto",
-   "subsectionTitle": "Лето",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [
-    "39",
-    "40"
-   ],
-   "colors": [
-    {
-     "oid": 32692,
-     "title": "Черный",
-     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_bsk07_1_k11/?oid=32692",
-     "price": 2940,
-     "oldPrice": 4200,
-     "images": [
-      "https://maniolini.ru/upload/iblock/44a/drc0644h87bvljlaa3e1p94okzmm7wha.jpg",
-      "https://maniolini.ru/upload/iblock/da6/9dg1kd0tkm84s4134yaa91ty790s1bkb.jpg",
-      "https://maniolini.ru/upload/iblock/8b9/04rztal6rdy6cwevc6z2uutggm7zc9sc.jpg",
-      "https://maniolini.ru/upload/iblock/2d0/7d6h66dcxo02fyu5vteq40bg5o1l3bpy.jpg",
-      "https://maniolini.ru/upload/iblock/47d/d2rxwvy3p9qp92ko3zba1i5ar043on0x.jpg"
-     ],
-     "sizes": [
-      "40"
-     ]
-    },
-    {
-     "oid": 32670,
-     "title": "Красный",
-     "swatch": "https://maniolini.ru/upload/uf/2a6/sa9lvq3afjoaddy326eujlaf4kmqf13z.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_bsk07_1_k11/?oid=32670",
-     "price": 2940,
-     "oldPrice": 4200,
-     "images": [
-      "https://maniolini.ru/upload/iblock/47d/d2rxwvy3p9qp92ko3zba1i5ar043on0x.jpg",
-      "https://maniolini.ru/upload/iblock/3a8/m13i3nntydr3xmi4is617enx4j4ssrvr.jpg",
-      "https://maniolini.ru/upload/iblock/b2b/s4fmnsnqnajb0kcwl6qrafn96y88qdbg.jpg",
-      "https://maniolini.ru/upload/iblock/3d4/mdhto0ms9mmmh29guo9ezmrw7kp6my67.jpg",
-      "https://maniolini.ru/upload/iblock/2da/row7gunb3jgs8jp76w9j8aaa6efgnnmz.jpg",
-      "https://maniolini.ru/upload/iblock/6fe/hsnspa8u338isslx6vevb9gvssqe3kwx.jpg",
-      "https://maniolini.ru/upload/iblock/9d7/r0o39gq6ea65nl9cv8rgk8k7vs02vpll.jpg",
-      "https://maniolini.ru/upload/iblock/08d/87oeqh2cvhglmu6f4u8g244c7rosowc7.jpg"
-     ],
-     "sizes": [
-      "39"
-     ]
-    }
-   ],
-   "price": 2940
   },
   {
    "id": 19443,
@@ -5387,6 +5329,62 @@
       "38",
       "39",
       "40"
+     ]
+    }
+   ],
+   "price": 2940
+  },
+  {
+   "id": 19508,
+   "name": "Босоножки",
+   "category": "obuv",
+   "subsection": "leto",
+   "subsectionTitle": "Лето",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [
+    "39",
+    "40"
+   ],
+   "colors": [
+    {
+     "oid": 32692,
+     "title": "Черный",
+     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_bsk07_1_k11/?oid=32692",
+     "price": 2940,
+     "oldPrice": 4200,
+     "images": [
+      "https://maniolini.ru/upload/iblock/44a/drc0644h87bvljlaa3e1p94okzmm7wha.jpg",
+      "https://maniolini.ru/upload/iblock/da6/9dg1kd0tkm84s4134yaa91ty790s1bkb.jpg",
+      "https://maniolini.ru/upload/iblock/8b9/04rztal6rdy6cwevc6z2uutggm7zc9sc.jpg",
+      "https://maniolini.ru/upload/iblock/2d0/7d6h66dcxo02fyu5vteq40bg5o1l3bpy.jpg",
+      "https://maniolini.ru/upload/iblock/47d/d2rxwvy3p9qp92ko3zba1i5ar043on0x.jpg"
+     ],
+     "sizes": [
+      "40"
+     ]
+    },
+    {
+     "oid": 32670,
+     "title": "Красный",
+     "swatch": "https://maniolini.ru/upload/uf/2a6/sa9lvq3afjoaddy326eujlaf4kmqf13z.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_bsk07_1_k11/?oid=32670",
+     "price": 2940,
+     "oldPrice": 4200,
+     "images": [
+      "https://maniolini.ru/upload/iblock/47d/d2rxwvy3p9qp92ko3zba1i5ar043on0x.jpg",
+      "https://maniolini.ru/upload/iblock/3a8/m13i3nntydr3xmi4is617enx4j4ssrvr.jpg",
+      "https://maniolini.ru/upload/iblock/b2b/s4fmnsnqnajb0kcwl6qrafn96y88qdbg.jpg",
+      "https://maniolini.ru/upload/iblock/3d4/mdhto0ms9mmmh29guo9ezmrw7kp6my67.jpg",
+      "https://maniolini.ru/upload/iblock/2da/row7gunb3jgs8jp76w9j8aaa6efgnnmz.jpg",
+      "https://maniolini.ru/upload/iblock/6fe/hsnspa8u338isslx6vevb9gvssqe3kwx.jpg",
+      "https://maniolini.ru/upload/iblock/9d7/r0o39gq6ea65nl9cv8rgk8k7vs02vpll.jpg",
+      "https://maniolini.ru/upload/iblock/08d/87oeqh2cvhglmu6f4u8g244c7rosowc7.jpg"
+     ],
+     "sizes": [
+      "39"
      ]
     }
    ],
@@ -5560,8 +5558,8 @@
    "price": 2310
   },
   {
-   "id": 19570,
-   "name": "Мюли",
+   "id": 19450,
+   "name": "Босоножки",
    "category": "obuv",
    "subsection": "leto",
    "subsectionTitle": "Лето",
@@ -5569,53 +5567,48 @@
    "new": false,
    "sale": false,
    "allSizes": [
-    "37",
+    "35",
     "38",
-    "39",
-    "40"
+    "41"
    ],
    "colors": [
     {
-     "oid": 32399,
+     "oid": 32685,
      "title": "Черный",
      "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/myuli/myuli_ml05_2_k5/?oid=32399",
-     "price": 2730,
-     "oldPrice": 3900,
+     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_45k4_1/?oid=32685",
+     "price": 2310,
+     "oldPrice": 3300,
      "images": [
-      "https://maniolini.ru/upload/iblock/391/xbdhcw57fbivh056wzvrm4cibea220vh.jpg",
-      "https://maniolini.ru/upload/iblock/aa9/c2abdy2vpn4nu5sd2spjwue3lvajtoh2.jpg",
-      "https://maniolini.ru/upload/iblock/9a2/q2fl3rvh3dyc8venpr3ge7fo1ovr9cj4.jpg",
-      "https://maniolini.ru/upload/iblock/74f/ut2rjdk3iusfif17cqigl3e38jr1hetk.jpg",
-      "https://maniolini.ru/upload/iblock/a2f/45wsjtr012pujqsptgme5tklsbkrv14k.jpg"
+      "https://maniolini.ru/upload/iblock/5f5/vlcv318p78a8ixakcx2wk7i72egltetp.jpg",
+      "https://maniolini.ru/upload/iblock/f0e/b30348ec7v004f9l3ooboqz0rrhulkwo.jpg",
+      "https://maniolini.ru/upload/iblock/0b6/37wwt6f7zefoufscvrj110yz1nkbfv9w.jpg",
+      "https://maniolini.ru/upload/iblock/3ce/0cbubqvdn2j3tuk34evh4ie5q34alon7.jpg"
      ],
      "sizes": [
-      "37",
       "38",
-      "40"
+      "41"
      ]
     },
     {
-     "oid": 32378,
-     "title": "Белый",
-     "swatch": "https://maniolini.ru/upload/uf/b57/g8omcrb5q80yratvrhwnfb5r0cr7an74.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/myuli/myuli_ml05_2_k5/?oid=32378",
-     "price": 2730,
-     "oldPrice": 3900,
+     "oid": 32659,
+     "title": "Бежевый",
+     "swatch": "https://maniolini.ru/upload/uf/01f/zfhhby3mpxuie56u8p9eof9050919i47.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_45k4_1/?oid=32659",
+     "price": 2310,
+     "oldPrice": 3300,
      "images": [
-      "https://maniolini.ru/upload/iblock/a2f/45wsjtr012pujqsptgme5tklsbkrv14k.jpg",
-      "https://maniolini.ru/upload/iblock/1d5/06a5kvoazv1a3hpszwupnmmtwdpy5gex.jpg",
-      "https://maniolini.ru/upload/iblock/c49/x0c6t9f13ro0r3ikvmiafdsa2vjrmkyk.jpg",
-      "https://maniolini.ru/upload/iblock/40e/bzpfp6mzr6fyay3isfjqp52qs0v96w2k.jpg"
+      "https://maniolini.ru/upload/iblock/ac2/q6vth7jea31nupk9fnnl984tvs1z7fte.jpg",
+      "https://maniolini.ru/upload/iblock/4d0/6pid7pjnufkr9m06l5fj1e4qqmto0kqy.jpg",
+      "https://maniolini.ru/upload/iblock/c2a/u5pf2mcdc8dnwzqqs3rkmmldqkszf3r2.jpg",
+      "https://maniolini.ru/upload/iblock/5f5/vlcv318p78a8ixakcx2wk7i72egltetp.jpg"
      ],
      "sizes": [
-      "37",
-      "38",
-      "39"
+      "35"
      ]
     }
    ],
-   "price": 2730
+   "price": 2310
   },
   {
    "id": 19263,
@@ -5677,8 +5670,8 @@
    "price": 2450
   },
   {
-   "id": 19450,
-   "name": "Босоножки",
+   "id": 19570,
+   "name": "Мюли",
    "category": "obuv",
    "subsection": "leto",
    "subsectionTitle": "Лето",
@@ -5686,48 +5679,87 @@
    "new": false,
    "sale": false,
    "allSizes": [
-    "35",
+    "37",
     "38",
-    "41"
+    "39",
+    "40"
    ],
    "colors": [
     {
-     "oid": 32685,
+     "oid": 32399,
      "title": "Черный",
      "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_45k4_1/?oid=32685",
-     "price": 2310,
-     "oldPrice": 3300,
+     "url": "https://maniolini.ru/catalog/obuv/leto/myuli/myuli_ml05_2_k5/?oid=32399",
+     "price": 2730,
+     "oldPrice": 3900,
      "images": [
-      "https://maniolini.ru/upload/iblock/5f5/vlcv318p78a8ixakcx2wk7i72egltetp.jpg",
-      "https://maniolini.ru/upload/iblock/f0e/b30348ec7v004f9l3ooboqz0rrhulkwo.jpg",
-      "https://maniolini.ru/upload/iblock/0b6/37wwt6f7zefoufscvrj110yz1nkbfv9w.jpg",
-      "https://maniolini.ru/upload/iblock/3ce/0cbubqvdn2j3tuk34evh4ie5q34alon7.jpg"
+      "https://maniolini.ru/upload/iblock/391/xbdhcw57fbivh056wzvrm4cibea220vh.jpg",
+      "https://maniolini.ru/upload/iblock/aa9/c2abdy2vpn4nu5sd2spjwue3lvajtoh2.jpg",
+      "https://maniolini.ru/upload/iblock/9a2/q2fl3rvh3dyc8venpr3ge7fo1ovr9cj4.jpg",
+      "https://maniolini.ru/upload/iblock/74f/ut2rjdk3iusfif17cqigl3e38jr1hetk.jpg",
+      "https://maniolini.ru/upload/iblock/a2f/45wsjtr012pujqsptgme5tklsbkrv14k.jpg"
      ],
      "sizes": [
+      "37",
       "38",
-      "41"
+      "40"
      ]
     },
     {
-     "oid": 32659,
-     "title": "Бежевый",
-     "swatch": "https://maniolini.ru/upload/uf/01f/zfhhby3mpxuie56u8p9eof9050919i47.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_45k4_1/?oid=32659",
-     "price": 2310,
-     "oldPrice": 3300,
+     "oid": 32378,
+     "title": "Белый",
+     "swatch": "https://maniolini.ru/upload/uf/b57/g8omcrb5q80yratvrhwnfb5r0cr7an74.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/myuli/myuli_ml05_2_k5/?oid=32378",
+     "price": 2730,
+     "oldPrice": 3900,
      "images": [
-      "https://maniolini.ru/upload/iblock/ac2/q6vth7jea31nupk9fnnl984tvs1z7fte.jpg",
-      "https://maniolini.ru/upload/iblock/4d0/6pid7pjnufkr9m06l5fj1e4qqmto0kqy.jpg",
-      "https://maniolini.ru/upload/iblock/c2a/u5pf2mcdc8dnwzqqs3rkmmldqkszf3r2.jpg",
-      "https://maniolini.ru/upload/iblock/5f5/vlcv318p78a8ixakcx2wk7i72egltetp.jpg"
+      "https://maniolini.ru/upload/iblock/a2f/45wsjtr012pujqsptgme5tklsbkrv14k.jpg",
+      "https://maniolini.ru/upload/iblock/1d5/06a5kvoazv1a3hpszwupnmmtwdpy5gex.jpg",
+      "https://maniolini.ru/upload/iblock/c49/x0c6t9f13ro0r3ikvmiafdsa2vjrmkyk.jpg",
+      "https://maniolini.ru/upload/iblock/40e/bzpfp6mzr6fyay3isfjqp52qs0v96w2k.jpg"
      ],
      "sizes": [
-      "35"
+      "37",
+      "38",
+      "39"
      ]
     }
    ],
-   "price": 2310
+   "price": 2730
+  },
+  {
+   "id": 19543,
+   "name": "Ботфорты",
+   "category": "obuv",
+   "subsection": "zima",
+   "subsectionTitle": "Зима",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [
+    "37",
+    "38",
+    "39"
+   ],
+   "colors": [
+    {
+     "oid": 31732,
+     "title": "Черный",
+     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
+     "url": "https://maniolini.ru/catalog/obuv/zima/botforty_2/botforty_z02_23_k2_kozha_lak/?oid=31732",
+     "price": 4600,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/30b/rpmc37m48gei52oe8kl1zxt2r1awlv2q.jpg"
+     ],
+     "sizes": [
+      "37",
+      "38",
+      "39"
+     ]
+    }
+   ],
+   "price": 4600
   },
   {
    "id": 34264,
@@ -5766,40 +5798,6 @@
     }
    ],
    "price": 5900
-  },
-  {
-   "id": 19543,
-   "name": "Ботфорты",
-   "category": "obuv",
-   "subsection": "zima",
-   "subsectionTitle": "Зима",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [
-    "37",
-    "38",
-    "39"
-   ],
-   "colors": [
-    {
-     "oid": 31732,
-     "title": "Черный",
-     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/zima/botforty_2/botforty_z02_23_k2_kozha_lak/?oid=31732",
-     "price": 4600,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/30b/rpmc37m48gei52oe8kl1zxt2r1awlv2q.jpg"
-     ],
-     "sizes": [
-      "37",
-      "38",
-      "39"
-     ]
-    }
-   ],
-   "price": 4600
   },
   {
    "id": 19012,
@@ -5964,6 +5962,62 @@
    "price": 2590
   },
   {
+   "id": 19470,
+   "name": "Босоножки",
+   "category": "obuv",
+   "subsection": "leto",
+   "subsectionTitle": "Лето",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [
+    "37",
+    "38",
+    "40"
+   ],
+   "colors": [
+    {
+     "oid": 32525,
+     "title": "Черный",
+     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_60k6_2/?oid=32525",
+     "price": 2590,
+     "oldPrice": 3700,
+     "images": [
+      "https://maniolini.ru/upload/iblock/c04/5syal3zgkzuqd6t8be85tyio9trzheu3.jpg",
+      "https://maniolini.ru/upload/iblock/e99/tz3ii6n5a9ps6ricqiqljp6w235yk327.jpg",
+      "https://maniolini.ru/upload/iblock/3ff/pt52acy95bjyo4th8rl03p6hkw6ys136.jpg",
+      "https://maniolini.ru/upload/iblock/4ad/k8mkof05eemr1qwrodt6q2nans19gcat.jpg",
+      "https://maniolini.ru/upload/iblock/b01/rgbwq73m3suku2oi7sv5888d851qs540.jpg"
+     ],
+     "sizes": [
+      "37",
+      "38",
+      "40"
+     ]
+    },
+    {
+     "oid": 25522,
+     "title": "Бежевый",
+     "swatch": "https://maniolini.ru/upload/uf/01f/zfhhby3mpxuie56u8p9eof9050919i47.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_60k6_2/?oid=25522",
+     "price": 2590,
+     "oldPrice": 3700,
+     "images": [
+      "https://maniolini.ru/upload/iblock/b01/rgbwq73m3suku2oi7sv5888d851qs540.jpg",
+      "https://maniolini.ru/upload/iblock/0c7/67lvwisps40qil75sq4nuqhdxb76dffd.jpg",
+      "https://maniolini.ru/upload/iblock/374/v871snnc989l9vxxilnpahe00o0z8kvc.jpg",
+      "https://maniolini.ru/upload/iblock/ef3/rpky1lyy1j2eodt0kq3enui9x62ktwmb.jpg"
+     ],
+     "sizes": [
+      "37",
+      "38"
+     ]
+    }
+   ],
+   "price": 2590
+  },
+  {
    "id": 19347,
    "name": "Ботинки",
    "category": "obuv",
@@ -5992,6 +6046,45 @@
     }
    ],
    "price": 4700
+  },
+  {
+   "id": 34245,
+   "name": "Казаки",
+   "category": "obuv",
+   "subsection": "demisezon",
+   "subsectionTitle": "Демисезон",
+   "hit": false,
+   "new": false,
+   "sale": true,
+   "allSizes": [
+    "39"
+   ],
+   "colors": [
+    {
+     "oid": 34458,
+     "title": "Черный",
+     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
+     "url": "https://maniolini.ru/catalog/obuv/demisezon/kazaki/kazaki_kkdn01_1_k5_5/?oid=34458",
+     "price": 7500,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/afd/wlf3avhb2v1fmu9axcndsaszijfp82gx.jpg",
+      "https://maniolini.ru/upload/iblock/bf8/90muy6nnz5sxpdrrknnn2sfqnjk0o8wx.jpg",
+      "https://maniolini.ru/upload/iblock/de1/j6uspphb9i2pr073il3zbmy9mep7kgqx.jpg",
+      "https://maniolini.ru/upload/iblock/8f1/037trt13zdvc097yv6nmuxj43znznrtq.jpg",
+      "https://maniolini.ru/upload/iblock/783/2eksjfe6ufe32q8phthn67dx1zjmz2ks.jpg",
+      "https://maniolini.ru/upload/iblock/1ec/0z18jxymqot6en8kgvwytnc65l6g8216.jpg",
+      "https://maniolini.ru/upload/iblock/390/fdnnnbpkj7766osel51n7tfhalxmue22.jpg",
+      "https://maniolini.ru/upload/iblock/824/aeyuddn2c8ki3o57epqukt5rpykg4z11.jpg",
+      "https://maniolini.ru/upload/iblock/8f8/5w2h9f9xjhx7jnw0qgwwe9c2yl9z60q5.jpg",
+      "https://maniolini.ru/upload/iblock/c23/2ga8pb5t6v7tp4f97fkv2iou3igmtley.jpg"
+     ],
+     "sizes": [
+      "39"
+     ]
+    }
+   ],
+   "price": 7500
   },
   {
    "id": 19505,
@@ -6049,101 +6142,6 @@
     }
    ],
    "price": 2590
-  },
-  {
-   "id": 19470,
-   "name": "Босоножки",
-   "category": "obuv",
-   "subsection": "leto",
-   "subsectionTitle": "Лето",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [
-    "37",
-    "38",
-    "40"
-   ],
-   "colors": [
-    {
-     "oid": 32525,
-     "title": "Черный",
-     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_60k6_2/?oid=32525",
-     "price": 2590,
-     "oldPrice": 3700,
-     "images": [
-      "https://maniolini.ru/upload/iblock/c04/5syal3zgkzuqd6t8be85tyio9trzheu3.jpg",
-      "https://maniolini.ru/upload/iblock/e99/tz3ii6n5a9ps6ricqiqljp6w235yk327.jpg",
-      "https://maniolini.ru/upload/iblock/3ff/pt52acy95bjyo4th8rl03p6hkw6ys136.jpg",
-      "https://maniolini.ru/upload/iblock/4ad/k8mkof05eemr1qwrodt6q2nans19gcat.jpg",
-      "https://maniolini.ru/upload/iblock/b01/rgbwq73m3suku2oi7sv5888d851qs540.jpg"
-     ],
-     "sizes": [
-      "37",
-      "38",
-      "40"
-     ]
-    },
-    {
-     "oid": 25522,
-     "title": "Бежевый",
-     "swatch": "https://maniolini.ru/upload/uf/01f/zfhhby3mpxuie56u8p9eof9050919i47.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_60k6_2/?oid=25522",
-     "price": 2590,
-     "oldPrice": 3700,
-     "images": [
-      "https://maniolini.ru/upload/iblock/b01/rgbwq73m3suku2oi7sv5888d851qs540.jpg",
-      "https://maniolini.ru/upload/iblock/0c7/67lvwisps40qil75sq4nuqhdxb76dffd.jpg",
-      "https://maniolini.ru/upload/iblock/374/v871snnc989l9vxxilnpahe00o0z8kvc.jpg",
-      "https://maniolini.ru/upload/iblock/ef3/rpky1lyy1j2eodt0kq3enui9x62ktwmb.jpg"
-     ],
-     "sizes": [
-      "37",
-      "38"
-     ]
-    }
-   ],
-   "price": 2590
-  },
-  {
-   "id": 34245,
-   "name": "Казаки",
-   "category": "obuv",
-   "subsection": "demisezon",
-   "subsectionTitle": "Демисезон",
-   "hit": false,
-   "new": false,
-   "sale": true,
-   "allSizes": [
-    "39"
-   ],
-   "colors": [
-    {
-     "oid": 34458,
-     "title": "Черный",
-     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/demisezon/kazaki/kazaki_kkdn01_1_k5_5/?oid=34458",
-     "price": 7500,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/afd/wlf3avhb2v1fmu9axcndsaszijfp82gx.jpg",
-      "https://maniolini.ru/upload/iblock/bf8/90muy6nnz5sxpdrrknnn2sfqnjk0o8wx.jpg",
-      "https://maniolini.ru/upload/iblock/de1/j6uspphb9i2pr073il3zbmy9mep7kgqx.jpg",
-      "https://maniolini.ru/upload/iblock/8f1/037trt13zdvc097yv6nmuxj43znznrtq.jpg",
-      "https://maniolini.ru/upload/iblock/783/2eksjfe6ufe32q8phthn67dx1zjmz2ks.jpg",
-      "https://maniolini.ru/upload/iblock/1ec/0z18jxymqot6en8kgvwytnc65l6g8216.jpg",
-      "https://maniolini.ru/upload/iblock/390/fdnnnbpkj7766osel51n7tfhalxmue22.jpg",
-      "https://maniolini.ru/upload/iblock/824/aeyuddn2c8ki3o57epqukt5rpykg4z11.jpg",
-      "https://maniolini.ru/upload/iblock/8f8/5w2h9f9xjhx7jnw0qgwwe9c2yl9z60q5.jpg",
-      "https://maniolini.ru/upload/iblock/c23/2ga8pb5t6v7tp4f97fkv2iou3igmtley.jpg"
-     ],
-     "sizes": [
-      "39"
-     ]
-    }
-   ],
-   "price": 7500
   },
   {
    "id": 19578,
@@ -6295,39 +6293,6 @@
    "price": 2590
   },
   {
-   "id": 19535,
-   "name": "Балетки с ремешком",
-   "category": "obuv",
-   "subsection": "leto",
-   "subsectionTitle": "Лето",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [
-    "38"
-   ],
-   "colors": [
-    {
-     "oid": 26497,
-     "title": "Красный",
-     "swatch": "https://maniolini.ru/upload/uf/2a6/sa9lvq3afjoaddy326eujlaf4kmqf13z.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/baletki/baletki_s_remeshkom_bln01_23_k1/?oid=26497",
-     "price": 3080,
-     "oldPrice": 4400,
-     "images": [
-      "https://maniolini.ru/upload/iblock/f09/7ta5xw4wg79uuxibhs1rmc2pzrm65ov2.jpg",
-      "https://maniolini.ru/upload/iblock/f18/lqya2z474oduvs0ud9x4g8ugd0pr3p05.jpg",
-      "https://maniolini.ru/upload/iblock/181/m1rbzmxdb5gap56p11n54ma633spt06i.jpg",
-      "https://maniolini.ru/upload/iblock/3f3/5yte8iu70dhbif03lnxnktdm5pt6jzwc.jpg"
-     ],
-     "sizes": [
-      "38"
-     ]
-    }
-   ],
-   "price": 3080
-  },
-  {
    "id": 19573,
    "name": "Мюли",
    "category": "obuv",
@@ -6387,6 +6352,39 @@
     }
    ],
    "price": 2590
+  },
+  {
+   "id": 19535,
+   "name": "Балетки с ремешком",
+   "category": "obuv",
+   "subsection": "leto",
+   "subsectionTitle": "Лето",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [
+    "38"
+   ],
+   "colors": [
+    {
+     "oid": 26497,
+     "title": "Красный",
+     "swatch": "https://maniolini.ru/upload/uf/2a6/sa9lvq3afjoaddy326eujlaf4kmqf13z.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/baletki/baletki_s_remeshkom_bln01_23_k1/?oid=26497",
+     "price": 3080,
+     "oldPrice": 4400,
+     "images": [
+      "https://maniolini.ru/upload/iblock/f09/7ta5xw4wg79uuxibhs1rmc2pzrm65ov2.jpg",
+      "https://maniolini.ru/upload/iblock/f18/lqya2z474oduvs0ud9x4g8ugd0pr3p05.jpg",
+      "https://maniolini.ru/upload/iblock/181/m1rbzmxdb5gap56p11n54ma633spt06i.jpg",
+      "https://maniolini.ru/upload/iblock/3f3/5yte8iu70dhbif03lnxnktdm5pt6jzwc.jpg"
+     ],
+     "sizes": [
+      "38"
+     ]
+    }
+   ],
+   "price": 3080
   },
   {
    "id": 19059,
@@ -6487,39 +6485,6 @@
    "price": 5000
   },
   {
-   "id": 19270,
-   "name": "Босоножки",
-   "category": "obuv",
-   "subsection": "leto",
-   "subsectionTitle": "Лето",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [
-    "39"
-   ],
-   "colors": [
-    {
-     "oid": 32341,
-     "title": "Бежевый",
-     "swatch": "https://maniolini.ru/upload/uf/01f/zfhhby3mpxuie56u8p9eof9050919i47.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_299_2/?oid=32341",
-     "price": 2730,
-     "oldPrice": 3900,
-     "images": [
-      "https://maniolini.ru/upload/iblock/1a0/ohrcvb1ox60qoz0j4ezbvj6g8v1sa9rl.jpg",
-      "https://maniolini.ru/upload/iblock/2d6/c3pjbh0uzdrkq74zqxcbo077t5xhy05x.jpg",
-      "https://maniolini.ru/upload/iblock/848/5pfop2d9id4f02kyayy26705dns5jhs4.jpg",
-      "https://maniolini.ru/upload/iblock/e6a/txandr8p1b5i0aqo3b07t80vgv1xt316.jpg"
-     ],
-     "sizes": [
-      "39"
-     ]
-    }
-   ],
-   "price": 2730
-  },
-  {
    "id": 19426,
    "name": "Ботинки",
    "category": "obuv",
@@ -6567,8 +6532,8 @@
    "price": 4700
   },
   {
-   "id": 19600,
-   "name": "Мюли",
+   "id": 19270,
+   "name": "Босоножки",
    "category": "obuv",
    "subsection": "leto",
    "subsectionTitle": "Лето",
@@ -6576,32 +6541,28 @@
    "new": false,
    "sale": false,
    "allSizes": [
-    "36"
+    "39"
    ],
    "colors": [
     {
-     "oid": 32198,
-     "title": "Черный",
-     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/myuli/myuli_ml17_2_s3/?oid=32198",
-     "price": 2590,
-     "oldPrice": 3700,
+     "oid": 32341,
+     "title": "Бежевый",
+     "swatch": "https://maniolini.ru/upload/uf/01f/zfhhby3mpxuie56u8p9eof9050919i47.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_299_2/?oid=32341",
+     "price": 2730,
+     "oldPrice": 3900,
      "images": [
-      "https://maniolini.ru/upload/iblock/4bc/9cxnfevuaquwb9wp85yhxkpvm8tv6qup.jpg",
-      "https://maniolini.ru/upload/iblock/c22/q1ppt59sgbkpc3tbr02poit9xa5hxx51.jpg",
-      "https://maniolini.ru/upload/iblock/3c7/iuwonsmo4h4nz20fyi0q5wn0l3ze70ih.jpg",
-      "https://maniolini.ru/upload/iblock/21d/p1w3d6wnb92iizs2iegft78olm51h5cy.jpg",
-      "https://maniolini.ru/upload/iblock/599/w46e26il4u1gxm2umvm6ocqzk8ex28dm.jpg",
-      "https://maniolini.ru/upload/iblock/371/py0rbwlenzw3ys3vwf9dh55idokwx505.jpg",
-      "https://maniolini.ru/upload/iblock/843/i3znyj2t54i9g4nlk8ucyz8xaf8mslrq.jpg",
-      "https://maniolini.ru/upload/iblock/c3a/xxo3r8bryuia1hlncw3kdgi90g33mna7.jpg"
+      "https://maniolini.ru/upload/iblock/1a0/ohrcvb1ox60qoz0j4ezbvj6g8v1sa9rl.jpg",
+      "https://maniolini.ru/upload/iblock/2d6/c3pjbh0uzdrkq74zqxcbo077t5xhy05x.jpg",
+      "https://maniolini.ru/upload/iblock/848/5pfop2d9id4f02kyayy26705dns5jhs4.jpg",
+      "https://maniolini.ru/upload/iblock/e6a/txandr8p1b5i0aqo3b07t80vgv1xt316.jpg"
      ],
      "sizes": [
-      "36"
+      "39"
      ]
     }
    ],
-   "price": 2590
+   "price": 2730
   },
   {
    "id": 34286,
@@ -6642,6 +6603,43 @@
     }
    ],
    "price": 4900
+  },
+  {
+   "id": 19600,
+   "name": "Мюли",
+   "category": "obuv",
+   "subsection": "leto",
+   "subsectionTitle": "Лето",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [
+    "36"
+   ],
+   "colors": [
+    {
+     "oid": 32198,
+     "title": "Черный",
+     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/myuli/myuli_ml17_2_s3/?oid=32198",
+     "price": 2590,
+     "oldPrice": 3700,
+     "images": [
+      "https://maniolini.ru/upload/iblock/4bc/9cxnfevuaquwb9wp85yhxkpvm8tv6qup.jpg",
+      "https://maniolini.ru/upload/iblock/c22/q1ppt59sgbkpc3tbr02poit9xa5hxx51.jpg",
+      "https://maniolini.ru/upload/iblock/3c7/iuwonsmo4h4nz20fyi0q5wn0l3ze70ih.jpg",
+      "https://maniolini.ru/upload/iblock/21d/p1w3d6wnb92iizs2iegft78olm51h5cy.jpg",
+      "https://maniolini.ru/upload/iblock/599/w46e26il4u1gxm2umvm6ocqzk8ex28dm.jpg",
+      "https://maniolini.ru/upload/iblock/371/py0rbwlenzw3ys3vwf9dh55idokwx505.jpg",
+      "https://maniolini.ru/upload/iblock/843/i3znyj2t54i9g4nlk8ucyz8xaf8mslrq.jpg",
+      "https://maniolini.ru/upload/iblock/c3a/xxo3r8bryuia1hlncw3kdgi90g33mna7.jpg"
+     ],
+     "sizes": [
+      "36"
+     ]
+    }
+   ],
+   "price": 2590
   },
   {
    "id": 19252,
@@ -6913,38 +6911,6 @@
    "price": 2940
   },
   {
-   "id": 19214,
-   "name": "Босоножки",
-   "category": "obuv",
-   "subsection": "leto",
-   "subsectionTitle": "Лето",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [
-    "35",
-    "38"
-   ],
-   "colors": [
-    {
-     "oid": 27955,
-     "title": "Белый",
-     "swatch": "https://maniolini.ru/upload/uf/b57/g8omcrb5q80yratvrhwnfb5r0cr7an74.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_271_2/?oid=27955",
-     "price": 2730,
-     "oldPrice": 3900,
-     "images": [
-      "https://maniolini.ru/upload/iblock/30f/3ius6oqhjxnr5laiuea005dv7nw7i2vy.jpg"
-     ],
-     "sizes": [
-      "35",
-      "38"
-     ]
-    }
-   ],
-   "price": 2730
-  },
-  {
    "id": 19284,
    "name": "Босоножки 18k10-1",
    "category": "obuv",
@@ -7001,6 +6967,38 @@
    "price": 2940
   },
   {
+   "id": 19214,
+   "name": "Босоножки",
+   "category": "obuv",
+   "subsection": "leto",
+   "subsectionTitle": "Лето",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [
+    "35",
+    "38"
+   ],
+   "colors": [
+    {
+     "oid": 27955,
+     "title": "Белый",
+     "swatch": "https://maniolini.ru/upload/uf/b57/g8omcrb5q80yratvrhwnfb5r0cr7an74.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_271_2/?oid=27955",
+     "price": 2730,
+     "oldPrice": 3900,
+     "images": [
+      "https://maniolini.ru/upload/iblock/30f/3ius6oqhjxnr5laiuea005dv7nw7i2vy.jpg"
+     ],
+     "sizes": [
+      "35",
+      "38"
+     ]
+    }
+   ],
+   "price": 2730
+  },
+  {
    "id": 19054,
    "name": "Балетки с бусинами",
    "category": "obuv",
@@ -7034,40 +7032,6 @@
     }
    ],
    "price": 3640
-  },
-  {
-   "id": 19394,
-   "name": "Ботинки",
-   "category": "obuv",
-   "subsection": "zima",
-   "subsectionTitle": "Зима",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [
-    "36"
-   ],
-   "colors": [
-    {
-     "oid": 31740,
-     "title": "Черный",
-     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/zima/botinki_2/botinki_fzn36_1_p5/?oid=31740",
-     "price": 5700,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/dd1/4bhunaf4pj0k2ifyow7mgl3wxzm8070h.jpg",
-      "https://maniolini.ru/upload/iblock/2e4/e2u2v6cc54tiiznnc6fp66oxgtuurgu9.jpg",
-      "https://maniolini.ru/upload/iblock/e41/e6abobs9o5ysa02erfhgdne3ai5vh33m.jpg",
-      "https://maniolini.ru/upload/iblock/d2c/wom2gwp8su3ps6g3it4smvflv430txv2.jpg",
-      "https://maniolini.ru/upload/iblock/ded/qh2g73f7ajy905s8orxrd6qbsyr6vlht.jpg"
-     ],
-     "sizes": [
-      "36"
-     ]
-    }
-   ],
-   "price": 5700
   },
   {
    "id": 19639,
@@ -7104,37 +7068,38 @@
    "price": 3360
   },
   {
-   "id": 19575,
-   "name": "Босоножки",
+   "id": 19394,
+   "name": "Ботинки",
    "category": "obuv",
-   "subsection": "leto",
-   "subsectionTitle": "Лето",
+   "subsection": "zima",
+   "subsectionTitle": "Зима",
    "hit": false,
    "new": false,
-   "sale": true,
+   "sale": false,
    "allSizes": [
-    "35"
+    "36"
    ],
    "colors": [
     {
-     "oid": 28539,
-     "title": "Лазурный",
-     "swatch": "https://maniolini.ru/upload/uf/fb6/z1jrzbd0qv6a0kb939lvzss1g1oelrvm.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_05k5_1/?oid=28539",
-     "price": 2450,
-     "oldPrice": 3500,
+     "oid": 31740,
+     "title": "Черный",
+     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
+     "url": "https://maniolini.ru/catalog/obuv/zima/botinki_2/botinki_fzn36_1_p5/?oid=31740",
+     "price": 5700,
+     "oldPrice": null,
      "images": [
-      "https://maniolini.ru/upload/iblock/8a5/11vmdthbkmru5y8ro7ctuytqm4nvxkht.jpg",
-      "https://maniolini.ru/upload/iblock/1a3/9255v298o7dd70p199okv81j1mltl3ca.jpg",
-      "https://maniolini.ru/upload/iblock/1ad/818qm2vafv48c6vqlvcrbc05oyzdt01p.jpg",
-      "https://maniolini.ru/upload/iblock/fdc/ae66or1bhqoaam2j5xchn9epcojwlit1.jpg"
+      "https://maniolini.ru/upload/iblock/dd1/4bhunaf4pj0k2ifyow7mgl3wxzm8070h.jpg",
+      "https://maniolini.ru/upload/iblock/2e4/e2u2v6cc54tiiznnc6fp66oxgtuurgu9.jpg",
+      "https://maniolini.ru/upload/iblock/e41/e6abobs9o5ysa02erfhgdne3ai5vh33m.jpg",
+      "https://maniolini.ru/upload/iblock/d2c/wom2gwp8su3ps6g3it4smvflv430txv2.jpg",
+      "https://maniolini.ru/upload/iblock/ded/qh2g73f7ajy905s8orxrd6qbsyr6vlht.jpg"
      ],
      "sizes": [
-      "35"
+      "36"
      ]
     }
    ],
-   "price": 2450
+   "price": 5700
   },
   {
    "id": 19723,
@@ -7166,6 +7131,39 @@
     }
    ],
    "price": 5200
+  },
+  {
+   "id": 19575,
+   "name": "Босоножки",
+   "category": "obuv",
+   "subsection": "leto",
+   "subsectionTitle": "Лето",
+   "hit": false,
+   "new": false,
+   "sale": true,
+   "allSizes": [
+    "35"
+   ],
+   "colors": [
+    {
+     "oid": 28539,
+     "title": "Лазурный",
+     "swatch": "https://maniolini.ru/upload/uf/fb6/z1jrzbd0qv6a0kb939lvzss1g1oelrvm.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_05k5_1/?oid=28539",
+     "price": 2450,
+     "oldPrice": 3500,
+     "images": [
+      "https://maniolini.ru/upload/iblock/8a5/11vmdthbkmru5y8ro7ctuytqm4nvxkht.jpg",
+      "https://maniolini.ru/upload/iblock/1a3/9255v298o7dd70p199okv81j1mltl3ca.jpg",
+      "https://maniolini.ru/upload/iblock/1ad/818qm2vafv48c6vqlvcrbc05oyzdt01p.jpg",
+      "https://maniolini.ru/upload/iblock/fdc/ae66or1bhqoaam2j5xchn9epcojwlit1.jpg"
+     ],
+     "sizes": [
+      "35"
+     ]
+    }
+   ],
+   "price": 2450
   },
   {
    "id": 19616,
@@ -7276,38 +7274,6 @@
    "price": 2450
   },
   {
-   "id": 19449,
-   "name": "Босоножки",
-   "category": "obuv",
-   "subsection": "leto",
-   "subsectionTitle": "Лето",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [
-    "39"
-   ],
-   "colors": [
-    {
-     "oid": 25289,
-     "title": "Черный",
-     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
-     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_bsk05_2/?oid=25289",
-     "price": 2590,
-     "oldPrice": 3700,
-     "images": [
-      "https://maniolini.ru/upload/iblock/4cc/7xhujq30swn9ccs66ipfbyr87p9135k2.jpg",
-      "https://maniolini.ru/upload/iblock/d44/ze88dplnifrzidi5a7v2o3v2uvi07197.jpg",
-      "https://maniolini.ru/upload/iblock/780/z6kmnu60vl00a1sfn9zhrt5gnjcoeicy.jpg"
-     ],
-     "sizes": [
-      "39"
-     ]
-    }
-   ],
-   "price": 2590
-  },
-  {
    "id": 19273,
    "name": "Босоножки",
    "category": "obuv",
@@ -7342,6 +7308,38 @@
     }
    ],
    "price": 2030
+  },
+  {
+   "id": 19449,
+   "name": "Босоножки",
+   "category": "obuv",
+   "subsection": "leto",
+   "subsectionTitle": "Лето",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [
+    "39"
+   ],
+   "colors": [
+    {
+     "oid": 25289,
+     "title": "Черный",
+     "swatch": "https://maniolini.ru/upload/uf/87b/y2t1pezl7eztkhzmchubp074hhayaqi3.png",
+     "url": "https://maniolini.ru/catalog/obuv/leto/bosonozhki/bosonozhki_bsk05_2/?oid=25289",
+     "price": 2590,
+     "oldPrice": 3700,
+     "images": [
+      "https://maniolini.ru/upload/iblock/4cc/7xhujq30swn9ccs66ipfbyr87p9135k2.jpg",
+      "https://maniolini.ru/upload/iblock/d44/ze88dplnifrzidi5a7v2o3v2uvi07197.jpg",
+      "https://maniolini.ru/upload/iblock/780/z6kmnu60vl00a1sfn9zhrt5gnjcoeicy.jpg"
+     ],
+     "sizes": [
+      "39"
+     ]
+    }
+   ],
+   "price": 2590
   },
   {
    "id": 19599,
@@ -7924,6 +7922,34 @@
    "price": 790
   },
   {
+   "id": 37791,
+   "name": "Свеча Рождественский вечер Special",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37791,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_rozhdestvenskiy_vecher_special/",
+     "price": 1190,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/717/hgyo7gjhrcfp12hj2dhb6s1fy1es2xz7.jpg",
+      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
+      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 1190
+  },
+  {
    "id": 37839,
    "name": "Свеча Ваниль и амбра Special",
    "category": "dlya_doma",
@@ -8008,62 +8034,6 @@
    "price": 1190
   },
   {
-   "id": 37791,
-   "name": "Свеча Рождественский вечер Special",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37791,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_rozhdestvenskiy_vecher_special/",
-     "price": 1190,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/717/hgyo7gjhrcfp12hj2dhb6s1fy1es2xz7.jpg",
-      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
-      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 1190
-  },
-  {
-   "id": 37847,
-   "name": "Свеча Яблочный штрудель Special",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37847,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_yablochnyy_shtrudel_special/",
-     "price": 1190,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/990/4xxb0fa9ln8m46sh6136zv40bmr6ae90.jpg",
-      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
-      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 1190
-  },
-  {
    "id": 37844,
    "name": "Свеча Пачули амбра Special",
    "category": "dlya_doma",
@@ -8118,6 +8088,34 @@
     }
    ],
    "price": 790
+  },
+  {
+   "id": 37847,
+   "name": "Свеча Яблочный штрудель Special",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37847,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_yablochnyy_shtrudel_special/",
+     "price": 1190,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/990/4xxb0fa9ln8m46sh6136zv40bmr6ae90.jpg",
+      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
+      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 1190
   },
   {
    "id": 37845,
@@ -8232,6 +8230,90 @@
    "price": 1190
   },
   {
+   "id": 37843,
+   "name": "Свеча Медовая ваниль Special",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37843,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_medovaya_vanil_special/",
+     "price": 1190,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/05e/0tkpqv08n0foe5fu4ur2xlxw52gi4v70.jpg",
+      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
+      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 1190
+  },
+  {
+   "id": 37828,
+   "name": "Свеча Ночной жасмин Special",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37828,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_nochnoy_zhasmin_special/",
+     "price": 1190,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/0ae/c4t5e9grdg42rbch8urz10x9g6war8hr.jpg",
+      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
+      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 1190
+  },
+  {
+   "id": 37824,
+   "name": "Свеча Амбра и уд Special",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37824,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_ambra_i_ud_special/",
+     "price": 1190,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/1a2/3ms1tshwojody2to7vcrgzwak31vozc6.jpg",
+      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
+      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 1190
+  },
+  {
    "id": 37822,
    "name": "Свеча Чёрный опиум Special",
    "category": "dlya_doma",
@@ -8288,8 +8370,8 @@
    "price": 790
   },
   {
-   "id": 37843,
-   "name": "Свеча Медовая ваниль Special",
+   "id": 37848,
+   "name": "Свеча Фруктовый мармелад Special",
    "category": "dlya_doma",
    "subsection": "svechi",
    "subsectionTitle": "Свечи",
@@ -8299,42 +8381,14 @@
    "allSizes": [],
    "colors": [
     {
-     "oid": 37843,
+     "oid": 37848,
      "title": "",
      "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_medovaya_vanil_special/",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_fruktovyy_marmelad_special/",
      "price": 1190,
      "oldPrice": null,
      "images": [
-      "https://maniolini.ru/upload/iblock/05e/0tkpqv08n0foe5fu4ur2xlxw52gi4v70.jpg",
-      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
-      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 1190
-  },
-  {
-   "id": 37837,
-   "name": "Свеча Перец и нероли, амбра Special",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37837,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_perets_i_neroli_ambra_special/",
-     "price": 1190,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/282/s1n3saivvgt815f1v1j0solzy7l0jkcb.jpg",
+      "https://maniolini.ru/upload/iblock/3a6/3m8qzql1t35uvk4qlb4jjsmh8rj1ddhk.jpg",
       "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
       "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
      ],
@@ -8372,8 +8426,8 @@
    "price": 1190
   },
   {
-   "id": 37828,
-   "name": "Свеча Ночной жасмин Special",
+   "id": 37837,
+   "name": "Свеча Перец и нероли, амбра Special",
    "category": "dlya_doma",
    "subsection": "svechi",
    "subsectionTitle": "Свечи",
@@ -8383,70 +8437,14 @@
    "allSizes": [],
    "colors": [
     {
-     "oid": 37828,
+     "oid": 37837,
      "title": "",
      "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_nochnoy_zhasmin_special/",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_perets_i_neroli_ambra_special/",
      "price": 1190,
      "oldPrice": null,
      "images": [
-      "https://maniolini.ru/upload/iblock/0ae/c4t5e9grdg42rbch8urz10x9g6war8hr.jpg",
-      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
-      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 1190
-  },
-  {
-   "id": 37848,
-   "name": "Свеча Фруктовый мармелад Special",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37848,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_fruktovyy_marmelad_special/",
-     "price": 1190,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/3a6/3m8qzql1t35uvk4qlb4jjsmh8rj1ddhk.jpg",
-      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
-      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 1190
-  },
-  {
-   "id": 37824,
-   "name": "Свеча Амбра и уд Special",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37824,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_ambra_i_ud_special/",
-     "price": 1190,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/1a2/3ms1tshwojody2to7vcrgzwak31vozc6.jpg",
+      "https://maniolini.ru/upload/iblock/282/s1n3saivvgt815f1v1j0solzy7l0jkcb.jpg",
       "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
       "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
      ],
@@ -8540,34 +8538,6 @@
    "price": 1190
   },
   {
-   "id": 37830,
-   "name": "Свеча Древний уд Special",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37830,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_drevniy_ud_special/",
-     "price": 1190,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/482/dybpd90b9lk2kzkc252d0yau7k990ira.jpg",
-      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
-      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 1190
-  },
-  {
    "id": 37794,
    "name": "Свеча Таити",
    "category": "dlya_doma",
@@ -8624,6 +8594,34 @@
    "price": 1190
   },
   {
+   "id": 37830,
+   "name": "Свеча Древний уд Special",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37830,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_drevniy_ud_special/",
+     "price": 1190,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/482/dybpd90b9lk2kzkc252d0yau7k990ira.jpg",
+      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
+      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 1190
+  },
+  {
    "id": 37836,
    "name": "Свеча Цитрусовый уд Special",
    "category": "dlya_doma",
@@ -8650,6 +8648,62 @@
     }
    ],
    "price": 1190
+  },
+  {
+   "id": 37805,
+   "name": "Свеча Восток",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37805,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_vostok/",
+     "price": 790,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/cda/o8sjip21w3f4clk6t3i56dfobigm37tt.jpg",
+      "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
+      "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 790
+  },
+  {
+   "id": 37795,
+   "name": "Свеча Черный опиум",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37795,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_chernyy_opium/",
+     "price": 790,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/5ab/822haed36iatqisypmreefldzsc5vwmf.jpg",
+      "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
+      "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 790
   },
   {
    "id": 37850,
@@ -8708,34 +8762,6 @@
    "price": 1190
   },
   {
-   "id": 37805,
-   "name": "Свеча Восток",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37805,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_vostok/",
-     "price": 790,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/cda/o8sjip21w3f4clk6t3i56dfobigm37tt.jpg",
-      "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
-      "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 790
-  },
-  {
    "id": 37840,
    "name": "Свеча Фруктовый бархат Special",
    "category": "dlya_doma",
@@ -8792,34 +8818,6 @@
    "price": 1190
   },
   {
-   "id": 37795,
-   "name": "Свеча Черный опиум",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37795,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_chernyy_opium/",
-     "price": 790,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/5ab/822haed36iatqisypmreefldzsc5vwmf.jpg",
-      "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
-      "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 790
-  },
-  {
    "id": 37803,
    "name": "Свеча №5",
    "category": "dlya_doma",
@@ -8846,6 +8844,34 @@
     }
    ],
    "price": 790
+  },
+  {
+   "id": 37827,
+   "name": "Свеча Марокканский кашемир Special",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37827,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_marokkanskiy_kashemir_special/",
+     "price": 1190,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/ed0/3vxkaypt5mokc3l3uaxy2rkmxa0w5u3z.jpg",
+      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
+      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 1190
   },
   {
    "id": 37826,
@@ -8923,34 +8949,6 @@
      "oldPrice": null,
      "images": [
       "https://maniolini.ru/upload/iblock/ef6/idqbvv2jfjui3kesr2ubj70cvyuo2sb6.jpg",
-      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
-      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 1190
-  },
-  {
-   "id": 37827,
-   "name": "Свеча Марокканский кашемир Special",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37827,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_marokkanskiy_kashemir_special/",
-     "price": 1190,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/ed0/3vxkaypt5mokc3l3uaxy2rkmxa0w5u3z.jpg",
       "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
       "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
      ],
@@ -9072,34 +9070,6 @@
    "price": 1190
   },
   {
-   "id": 37778,
-   "name": "Свеча Пачули и ваниль Special",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37778,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_pachuli_i_vanil_special/",
-     "price": 1190,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/81d/wdqs1o1ja6m5bsm1l6c29eq5clx2n6mr.jpg",
-      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
-      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 1190
-  },
-  {
    "id": 37776,
    "name": "Свеча Сандал и специи",
    "category": "dlya_doma",
@@ -9126,6 +9096,34 @@
     }
    ],
    "price": 790
+  },
+  {
+   "id": 37778,
+   "name": "Свеча Пачули и ваниль Special",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37778,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_pachuli_i_vanil_special/",
+     "price": 1190,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/81d/wdqs1o1ja6m5bsm1l6c29eq5clx2n6mr.jpg",
+      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
+      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 1190
   },
   {
    "id": 37801,
@@ -9382,6 +9380,35 @@
    "price": 1190
   },
   {
+   "id": 37281,
+   "name": "Свеча Тонка и уд Special",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37281,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_tonka_i_ud_special/",
+     "price": 1190,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/f42/4wpv0w0poet9y47v3q40tjdesn4lxspz.jpg",
+      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
+      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg",
+      "https://maniolini.ru/upload/iblock/2dc/yq86kgk02lc6jfw900smi2hionan0bsc.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 1190
+  },
+  {
    "id": 37759,
    "name": "Свеча Кокос и сандал",
    "category": "dlya_doma",
@@ -9410,8 +9437,8 @@
    "price": 790
   },
   {
-   "id": 37281,
-   "name": "Свеча Тонка и уд Special",
+   "id": 37799,
+   "name": "Свеча Гормон",
    "category": "dlya_doma",
    "subsection": "svechi",
    "subsectionTitle": "Свечи",
@@ -9421,22 +9448,21 @@
    "allSizes": [],
    "colors": [
     {
-     "oid": 37281,
+     "oid": 37799,
      "title": "",
      "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_tonka_i_ud_special/",
-     "price": 1190,
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_gormon/",
+     "price": 790,
      "oldPrice": null,
      "images": [
-      "https://maniolini.ru/upload/iblock/f42/4wpv0w0poet9y47v3q40tjdesn4lxspz.jpg",
-      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
-      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg",
-      "https://maniolini.ru/upload/iblock/2dc/yq86kgk02lc6jfw900smi2hionan0bsc.jpg"
+      "https://maniolini.ru/upload/iblock/4f0/76kmscnodsy4e5b8mynf54781uk9iamc.jpg",
+      "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
+      "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg"
      ],
      "sizes": []
     }
    ],
-   "price": 1190
+   "price": 790
   },
   {
    "id": 37182,
@@ -9525,8 +9551,8 @@
    "price": 790
   },
   {
-   "id": 37799,
-   "name": "Свеча Гормон",
+   "id": 37280,
+   "name": "Свеча Лавандовые поля Special",
    "category": "dlya_doma",
    "subsection": "svechi",
    "subsectionTitle": "Свечи",
@@ -9536,21 +9562,22 @@
    "allSizes": [],
    "colors": [
     {
-     "oid": 37799,
+     "oid": 37280,
      "title": "",
      "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_gormon/",
-     "price": 790,
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_lavandovye_polya_special/",
+     "price": 1190,
      "oldPrice": null,
      "images": [
-      "https://maniolini.ru/upload/iblock/4f0/76kmscnodsy4e5b8mynf54781uk9iamc.jpg",
-      "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
-      "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg"
+      "https://maniolini.ru/upload/iblock/288/1hlf6uyantj93zvegn1ygslwjk2t0lgl.jpg",
+      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
+      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg",
+      "https://maniolini.ru/upload/iblock/0d8/ckzb34sw8edahr27mxgyvmm22gmgypza.jpg"
      ],
      "sizes": []
     }
    ],
-   "price": 790
+   "price": 1190
   },
   {
    "id": 37183,
@@ -9580,35 +9607,6 @@
     }
    ],
    "price": 790
-  },
-  {
-   "id": 37280,
-   "name": "Свеча Лавандовые поля Special",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37280,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_lavandovye_polya_special/",
-     "price": 1190,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/288/1hlf6uyantj93zvegn1ygslwjk2t0lgl.jpg",
-      "https://maniolini.ru/upload/iblock/d84/j6ne30oeyhx64bznmey9mkwjm590ezbd.jpg",
-      "https://maniolini.ru/upload/iblock/dd5/12kn4v8ikw3l3dwtyxz5rqh5yhe13p8o.jpg",
-      "https://maniolini.ru/upload/iblock/0d8/ckzb34sw8edahr27mxgyvmm22gmgypza.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 1190
   },
   {
    "id": 37173,
@@ -9698,35 +9696,6 @@
    "price": 790
   },
   {
-   "id": 37175,
-   "name": "Свеча Морская соль и орхидея",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37175,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_morskaya_sol_i_orkhideya/",
-     "price": 790,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/1b0/sfwxc5prbsb8w0zpejiwdbb12358m5un.jpg",
-      "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
-      "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg",
-      "https://maniolini.ru/upload/iblock/c1f/18x4ub540ldc1ojpzld908bi6btm2on3.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 790
-  },
-  {
    "id": 37180,
    "name": "Свеча Тонка и уд",
    "category": "dlya_doma",
@@ -9749,6 +9718,35 @@
       "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
       "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg",
       "https://maniolini.ru/upload/iblock/2dc/yq86kgk02lc6jfw900smi2hionan0bsc.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 790
+  },
+  {
+   "id": 37175,
+   "name": "Свеча Морская соль и орхидея",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37175,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_morskaya_sol_i_orkhideya/",
+     "price": 790,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/1b0/sfwxc5prbsb8w0zpejiwdbb12358m5un.jpg",
+      "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
+      "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg",
+      "https://maniolini.ru/upload/iblock/c1f/18x4ub540ldc1ojpzld908bi6btm2on3.jpg"
      ],
      "sizes": []
     }
@@ -9783,6 +9781,35 @@
     }
    ],
    "price": 1190
+  },
+  {
+   "id": 37179,
+   "name": "Свеча Голубая ель",
+   "category": "dlya_doma",
+   "subsection": "svechi",
+   "subsectionTitle": "Свечи",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 37179,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_golubaya_el/",
+     "price": 790,
+     "oldPrice": null,
+     "images": [
+      "https://maniolini.ru/upload/iblock/3c6/u90prgi0s8prbgr2elgag2ur1g9cchny.jpg",
+      "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
+      "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg",
+      "https://maniolini.ru/upload/iblock/1cf/mq3x9ohqwdfq13omob688gs0van2qds9.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 790
   },
   {
    "id": 37171,
@@ -9843,8 +9870,8 @@
    "price": 790
   },
   {
-   "id": 37179,
-   "name": "Свеча Голубая ель",
+   "id": 37174,
+   "name": "Свеча Манго-кокос",
    "category": "dlya_doma",
    "subsection": "svechi",
    "subsectionTitle": "Свечи",
@@ -9854,17 +9881,17 @@
    "allSizes": [],
    "colors": [
     {
-     "oid": 37179,
+     "oid": 37174,
      "title": "",
      "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_golubaya_el/",
+     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_mango_kokos/",
      "price": 790,
      "oldPrice": null,
      "images": [
-      "https://maniolini.ru/upload/iblock/3c6/u90prgi0s8prbgr2elgag2ur1g9cchny.jpg",
+      "https://maniolini.ru/upload/iblock/685/dfcy9dn2f8duyp1sgl5bmd6nvliq383o.jpg",
       "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
       "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg",
-      "https://maniolini.ru/upload/iblock/1cf/mq3x9ohqwdfq13omob688gs0van2qds9.jpg"
+      "https://maniolini.ru/upload/iblock/b9a/c4tu2z67uhh9a5vrup8527nmvvj38psv.jpg"
      ],
      "sizes": []
     }
@@ -9894,35 +9921,6 @@
       "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
       "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg",
       "https://maniolini.ru/upload/iblock/0d8/ckzb34sw8edahr27mxgyvmm22gmgypza.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 790
-  },
-  {
-   "id": 37174,
-   "name": "Свеча Манго-кокос",
-   "category": "dlya_doma",
-   "subsection": "svechi",
-   "subsectionTitle": "Свечи",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 37174,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/svechi/svecha_mango_kokos/",
-     "price": 790,
-     "oldPrice": null,
-     "images": [
-      "https://maniolini.ru/upload/iblock/685/dfcy9dn2f8duyp1sgl5bmd6nvliq383o.jpg",
-      "https://maniolini.ru/upload/iblock/0ad/26vwbz8v5uyk0ftbjyvg588k3z32au1k.jpg",
-      "https://maniolini.ru/upload/iblock/125/i6alfb5f7tfz4cvgm2qi19a0lfe1y1x4.jpg",
-      "https://maniolini.ru/upload/iblock/b9a/c4tu2z67uhh9a5vrup8527nmvvj38psv.jpg"
      ],
      "sizes": []
     }
@@ -10133,35 +10131,6 @@
    "price": 1120
   },
   {
-   "id": 18808,
-   "name": "Диффузор Lost Cherry",
-   "category": "dlya_doma",
-   "subsection": "diffuzory",
-   "subsectionTitle": "Диффузоры",
-   "hit": false,
-   "new": false,
-   "sale": false,
-   "allSizes": [],
-   "colors": [
-    {
-     "oid": 18808,
-     "title": "",
-     "swatch": "",
-     "url": "https://maniolini.ru/catalog/dlya_doma/diffuzory/diffuzor_lost_cherry/",
-     "price": 1260,
-     "oldPrice": 1800,
-     "images": [
-      "https://maniolini.ru/upload/iblock/1c6/7b8sevpfnakraky0vwq4u0dvpri18flw.jpg",
-      "https://maniolini.ru/upload/iblock/6eb/lmmj1bkwc9cu791pdbs2grt9ci71y77s.jpg",
-      "https://maniolini.ru/upload/iblock/e71/sbziru3s3mprbucnjaqye925h1j2au4i.jpg",
-      "https://maniolini.ru/upload/iblock/fc3/8egkzuy2gds1f1pmr7v01jzb5968stto.jpg"
-     ],
-     "sizes": []
-    }
-   ],
-   "price": 1260
-  },
-  {
    "id": 19211,
    "name": "Рефил",
    "category": "dlya_doma",
@@ -10192,6 +10161,35 @@
     }
    ],
    "price": 1000
+  },
+  {
+   "id": 18808,
+   "name": "Диффузор Lost Cherry",
+   "category": "dlya_doma",
+   "subsection": "diffuzory",
+   "subsectionTitle": "Диффузоры",
+   "hit": false,
+   "new": false,
+   "sale": false,
+   "allSizes": [],
+   "colors": [
+    {
+     "oid": 18808,
+     "title": "",
+     "swatch": "",
+     "url": "https://maniolini.ru/catalog/dlya_doma/diffuzory/diffuzor_lost_cherry/",
+     "price": 1260,
+     "oldPrice": 1800,
+     "images": [
+      "https://maniolini.ru/upload/iblock/1c6/7b8sevpfnakraky0vwq4u0dvpri18flw.jpg",
+      "https://maniolini.ru/upload/iblock/6eb/lmmj1bkwc9cu791pdbs2grt9ci71y77s.jpg",
+      "https://maniolini.ru/upload/iblock/e71/sbziru3s3mprbucnjaqye925h1j2au4i.jpg",
+      "https://maniolini.ru/upload/iblock/fc3/8egkzuy2gds1f1pmr7v01jzb5968stto.jpg"
+     ],
+     "sizes": []
+    }
+   ],
+   "price": 1260
   },
   {
    "id": 18809,
